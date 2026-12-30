@@ -44,7 +44,7 @@ services:
   # Telegram, everything else is spliced to the decoy website.
   telemt:
     <<: *hardened
-    image: ghcr.io/telemt/telemt:3.5.17@sha256:1c0c93815638dd40b37c79621317d7094d015f58673751603718221df4a53392
+    image: ghcr.io/telemt/telemt:3.5.18@sha256:3f4f2a41008f5301fa40046f4705a3d889797851a2fe2704a4948c4008c1985e
     user: "65534:65534"
     entrypoint: ["/app/telemt"]
     command: ["run", "/etc/telemt/config.toml"]
